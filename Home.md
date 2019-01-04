@@ -12,6 +12,10 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 - Logistic Regression
 
+- Lasso
+
+- Ridge
+
 - Decision Tree
 
 - Random Forest
