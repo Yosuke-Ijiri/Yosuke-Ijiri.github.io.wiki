@@ -1,6 +1,7 @@
 Welcome to the Yosuke-Ijiri.github.io wiki!
 
 # Models
+$ \pi $
 
 ## Supervised Learning
 
