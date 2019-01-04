@@ -1,7 +1,6 @@
 Welcome to the Yosuke-Ijiri.github.io wiki!
 
 # Models
-$ x = y $
 
 ## Supervised Learning
 
