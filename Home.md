@@ -6,6 +6,10 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 - No Free Lunch Theorem
 
+- Cross Validation
+
+- SMOTE (Synthetic Minority Over-sampling Technique)
+
 # Models
 
 ## Supervised Learning
