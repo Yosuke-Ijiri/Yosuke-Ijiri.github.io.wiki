@@ -36,6 +36,8 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 - Random Forest
 
+- Ada Boost
+
 - XG Boost
 
 - k-NN
