@@ -1,5 +1,11 @@
 Welcome to the Yosuke-Ijiri.github.io wiki!
 
+# Data
+
+- Curse of dimensionality (次元の呪い)
+
+- No Free Lunch Theorem
+
 # Models
 
 ## Supervised Learning
@@ -33,4 +39,3 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 - K-means
 
 - Community Detection
-
