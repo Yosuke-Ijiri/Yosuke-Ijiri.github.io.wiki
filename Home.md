@@ -2,8 +2,8 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 # Data
 
-- Curse of dimensionality (次元の呪い)
-  [一言説明]
+- Curse of dimensionality (次元の呪い)  
+  [一言説明]  
   [発展]
 
 - No Free Lunch Theorem
