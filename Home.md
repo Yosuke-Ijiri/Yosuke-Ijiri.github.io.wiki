@@ -12,6 +12,10 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 - SMOTE (Synthetic Minority Over-sampling Technique)
 
+- Multicollinearity (多重共線性)  
+ e.g. dummy variables not doing 'pd.get_dummies(df,drop_first=True)'
+
+
 # Models
 
 ## Supervised Learning
