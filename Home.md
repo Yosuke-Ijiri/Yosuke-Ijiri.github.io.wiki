@@ -5,6 +5,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 - Curse of dimensionality (次元の呪い)  
   [一言説明]  
   [発展]
+http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/
 
 - No Free Lunch Theorem
 
