@@ -27,9 +27,12 @@ https://www.algosome.com/articles/dummy-variable-trap-regression.html
 
 - Boosting
 
-- Linear Regression
+- Linear Regression  
+Different from Econometrics?
 
-- Logistic Regression
+- Logistic Regression  
+ベルヌーイ分布に基づく最尤推定?  
+Different from Econometrics?
 
 - Lasso
 
