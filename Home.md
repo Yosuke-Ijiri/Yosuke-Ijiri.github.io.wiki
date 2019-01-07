@@ -58,6 +58,8 @@ Different from Econometrics?
 
 - Community Detection
 
-# Others
+# Data Science in general  
+https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-c81826082ac3  
+> To avoid getting put out in the cold by an AI Winter, the best thing you can do is **be specific** about the problem you are trying to solve and understand its nature. After that, find approaches that provide an intuitive path to a solution for that particular problem.
 
 - Ensemble
