@@ -48,7 +48,10 @@ Different from Econometrics?
 
 - k-NN
 
-- Support Vector Machine
+- Support Vector Machine (:SVM, or Support Vector machine Classification: SVC)
+ 超平面を使って線形分離する  
+ - RKHS (Reproducing Kernel Hilbert Space)  
+  再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる
 
 - Neural Network
 
