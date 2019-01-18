@@ -23,7 +23,11 @@ https://www.algosome.com/articles/dummy-variable-trap-regression.html
 
 ## Supervised Learning
 
-- Bagging
+- Boostrap Sampling
+  重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる。(Out-of-Bag, OOB)
+
+- Bagging (**B**ootstrap **Agg**regat**ing**)
+　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめることでPredictionをする。
 
 - Boosting  
 　弱学習器から強学習器を作る方法のこと　
@@ -48,6 +52,7 @@ Different from Econometrics?
 - Decision Tree
 
 - Random Forest
+  各識別器で使用する特徴量を指定回数だけランダムに選択し、平均を取る。Baggingは標本自体を変えるという点で異なる。
 
 - Ada Boost
 
@@ -55,7 +60,7 @@ Different from Econometrics?
 
 - k-NN
 
-- Support Vector Machine (:SVM, or Support Vector machine Classification: SVC)
+- Support Vector Machine (SVM, or Support Vector machine Classification, SVC)
  超平面を使って線形分離する  
  - RKHS (Reproducing Kernel Hilbert Space)  
   再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる
