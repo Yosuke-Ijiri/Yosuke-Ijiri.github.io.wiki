@@ -18,14 +18,14 @@ http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/
  In this case, X becomes singular matrix (正則行列でない/逆行列が存在しない).
 https://www.algosome.com/articles/dummy-variable-trap-regression.html
 
+- Boostrap Sampling  
+  重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。
+
 
 # Models
 
 ## Supervised Learning
-
-- Boostrap Sampling  
-  重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。  
-
+  
 - Bagging (**B**ootstrap **Agg**regat**ing**)  
 　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめることでPredictionをする。Ensemble methodsの一つ。  
 
