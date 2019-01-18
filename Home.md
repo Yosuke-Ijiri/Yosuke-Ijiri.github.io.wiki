@@ -5,7 +5,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 - Curse of dimensionality (次元の呪い)  
   [一言説明]  
   [発展]
-http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/
+  http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/
 
 - No Free Lunch Theorem
 
@@ -14,9 +14,9 @@ http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/
 - SMOTE (Synthetic Minority Over-sampling Technique)
 
 - Multicollinearity (多重共線性)  
- e.g. dummy variables not doing 'pd.get_dummies(df,drop_first=True)': Dummy Variable Trap  
- In this case, X becomes singular matrix (正則行列でない/逆行列が存在しない).
-https://www.algosome.com/articles/dummy-variable-trap-regression.html
+  e.g. dummy variables not doing 'pd.get_dummies(df,drop_first=True)': Dummy Variable Trap  
+  In this case, X becomes singular matrix (正則行列でない/逆行列が存在しない).
+  https://www.algosome.com/articles/dummy-variable-trap-regression.html
 
 - Boostrap Sampling  
   重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。
@@ -36,14 +36,20 @@ https://www.algosome.com/articles/dummy-variable-trap-regression.html
   3. 同様に<img src="https://latex.codecogs.com/gif.latex?f_k(x)" />まで作る。  
   4. 誤分類の少ない学習器の重み<img src="https://latex.codecogs.com/gif.latex?\alpha" />を大きくして、<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />から<img src="https://latex.codecogs.com/gif.latex?f_k(x)" />から、強学習器<img src="https://latex.codecogs.com/gif.latex?f(x)&space;=&space;sign(\sum^{k}_{t=1}\alpha_t&space;f_t(x))" />を作る。
 
-Reference: https://mathwords.net/adaboost　
+  Reference: https://mathwords.net/adaboost　
+
+- AdaBoost (**Ada**ptive **Boost**ing)  
+  AdaBoostは前の分類機の間違いに応じて調整された次の分類機を作るという意味で適応的(Adaptive)である。
+
+- XG Boost
+  XGBoostとは，Gradient BoostingとRandom Forestsを組み合わせたアンサンブル学習である。
 
 - Linear Regression  
-Different from Econometrics?
+  Different from Econometrics?
 
 - Logistic Regression  
-ベルヌーイ分布に基づく最尤推定?  
-Different from Econometrics?
+  ベルヌーイ分布に基づく最尤推定?  
+  Different from Econometrics?
 
 - Lasso
 
@@ -54,14 +60,10 @@ Different from Econometrics?
 - Random Forest
   各識別器で使用する特徴量を指定回数だけランダムに選択し、平均を取る。Baggingは標本自体を変えるという点で異なる。
 
-- Ada Boost
-
-- XG Boost
-
 - k-NN
 
 - Support Vector Machine (SVM, or Support Vector machine Classification, SVC)
- 超平面を使って線形分離する  
+  超平面を使って線形分離する  
  - RKHS (Reproducing Kernel Hilbert Space)  
   再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる
 
