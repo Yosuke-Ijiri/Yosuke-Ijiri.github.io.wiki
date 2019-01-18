@@ -43,7 +43,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 - XG Boost
   XGBoostとは，Gradient BoostingとRandom Forestsを組み合わせたアンサンブル学習である。
-
+  Ref: https://xgboost.readthedocs.io/en/latest/tutorials/model.html
 - Linear Regression  
   Different from Econometrics?
 
