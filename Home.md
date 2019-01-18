@@ -24,13 +24,13 @@ https://www.algosome.com/articles/dummy-variable-trap-regression.html
 ## Supervised Learning
 
 - Boostrap Sampling  
-  重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる。(Out-of-Bag, OOB)
+  重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。  
 
 - Bagging (**B**ootstrap **Agg**regat**ing**)  
-　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめることでPredictionをする。
+　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめることでPredictionをする。Ensemble methodsの一つ。  
 
 - Boosting  
-　弱学習器から強学習器を作る方法のこと　
+　弱学習器から強学習器を作る方法のこと。Ensemble methodsの一つ。
   1. まず通常通りERM <img src="https://latex.codecogs.com/gif.latex?f_1(x)" /> を作る。  
   2. 各データのloss functionに重み<img src="https://latex.codecogs.com/gif.latex?w" />をつけて、<img src="https://latex.codecogs.com/gif.latex?f_2(x)" />を作る。<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />で正しく分類できなかったデータに大きな重みをつける。  
   3. 同様に<img src="https://latex.codecogs.com/gif.latex?f_k(x)" />まで作る。  
@@ -76,5 +76,3 @@ Different from Econometrics?
 # Data Science in general  
 https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-c81826082ac3  
 > To avoid getting put out in the cold by an AI Winter, the best thing you can do is **be specific** about the problem you are trying to solve and understand its nature. After that, find approaches that provide an intuitive path to a solution for that particular problem.
-
-- Ensemble
