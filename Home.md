@@ -41,7 +41,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 - AdaBoost (**Ada**ptive **Boost**ing)  
   AdaBoostは前の分類機の間違いに応じて調整された次の分類機を作るという意味で適応的(Adaptive)である。
 
-- XG Boost
+- XG Boost  
   XGBoost stands for “Extreme Gradient Boosting”  
   XGBoostとは，Gradient BoostingとRandom Forestsを組み合わせたアンサンブル学習である。
   Ref: https://xgboost.readthedocs.io/en/latest/tutorials/model.html
