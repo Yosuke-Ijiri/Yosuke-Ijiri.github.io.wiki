@@ -23,10 +23,10 @@ https://www.algosome.com/articles/dummy-variable-trap-regression.html
 
 ## Supervised Learning
 
-- Boostrap Sampling
+- Boostrap Sampling  
   重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる。(Out-of-Bag, OOB)
 
-- Bagging (**B**ootstrap **Agg**regat**ing**)
+- Bagging (**B**ootstrap **Agg**regat**ing**)  
 　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめることでPredictionをする。
 
 - Boosting  
