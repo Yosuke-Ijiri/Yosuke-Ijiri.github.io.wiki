@@ -27,7 +27,7 @@ https://www.algosome.com/articles/dummy-variable-trap-regression.html
 
 - Boosting  
 　弱学習器から強学習器を作る方法のこと　
-  1. まず通常通りERM $f_1(x)$を作る。  
+  1. まず通常通りERM <img src="https://latex.codecogs.com/png.latex?f_1(x)" /> を作る。  
   2. 各データのloss functionに重み$w$をつけて、$f_2(x)$を作る。$f_1$で正しく分類できなかったデータに大きな重みをつける。  
   3. 同様に$f_k(x)$まで作る。  
   4. 誤分類の少ない学習器の重み$\alpha$を大きくして、$f_1(x)$から$f_k(x)$から、強学習器$f(x) = sign(\sum{k}{t=1}\alpha_t f_t(x))$を作る。
