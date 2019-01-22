@@ -31,7 +31,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 - Boosting  
   理論的にはERMで、loss functionをexponential lossとし、ensemble de classifiersをH_lambda (= lambda-enveloppe convexe de G)としたもの。  
-  ただし、これはprobleme d'optimisation convexeであるにも関わらず、H_lambdaが無限次元である可能性があり、解くのが難しい。そこで、これをアルゴリズムとして近似解を計算可能なものにしたのが、次のAdaBoostである。
+  ただし、これはprobleme d'optimisation convexeであるにも関わらず、H_lambdaが無限次元である可能性があり、解くのが難しい。そこで、これをアルゴリズムとして近似解を計算可能なものにしたのが、次のAdaBoostである。M→+∞とすれば、きちんとBoostingの理論解に収束する。
 
 - AdaBoost (**Ada**ptive **Boost**ing)    
   AdaBoostは前の分類機の間違いに応じて調整された次の分類機を作るという意味で適応的(Adaptive)である。　
@@ -39,8 +39,8 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 　弱学習器から強学習器を作る方法のこと。Ensemble methodsの一つ。
   1. まず通常通りERM <img src="https://latex.codecogs.com/gif.latex?f_1(x)" /> を作る。  
   2. 各データのloss functionに重み<img src="https://latex.codecogs.com/gif.latex?w" />をつけて、<img src="https://latex.codecogs.com/gif.latex?f_2(x)" />を作る。<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />で正しく分類できなかったデータに大きな重みをつける。  
-  3. 同様に<img src="https://latex.codecogs.com/gif.latex?f_k(x)" />まで作る。  
-  4. 誤分類の少ない学習器の重み<img src="https://latex.codecogs.com/gif.latex?\alpha" />を大きくして、<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />から<img src="https://latex.codecogs.com/gif.latex?f_k(x)" />から、強学習器<img src="https://latex.codecogs.com/gif.latex?f(x)&space;=&space;sign(\sum^{k}_{t=1}\alpha_t&space;f_t(x))" />を作る。
+  3. 同様に<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />まで作る。  
+  4. 誤分類の少ない学習器の重み<img src="https://latex.codecogs.com/gif.latex?\alpha" />を大きくして、<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />から<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />から、強学習器<img src="https://latex.codecogs.com/gif.latex?f(x)&space;=&space;sign(\sum^{M}_{t=1}\alpha_t&space;f_m(x))" />を作る。
 
   Reference: https://mathwords.net/adaboost　
 
