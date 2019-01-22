@@ -40,7 +40,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
   1. まず通常通りERM <img src="https://latex.codecogs.com/gif.latex?f_1(x)" /> を作る。  
   2. 各データのloss functionに重み<img src="https://latex.codecogs.com/gif.latex?w" />をつけて、<img src="https://latex.codecogs.com/gif.latex?f_2(x)" />を作る。<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />で正しく分類できなかったデータに大きな重みをつける。  
   3. 同様に<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />まで作る。  
-  4. 誤分類の少ない学習器の重み<img src="https://latex.codecogs.com/gif.latex?\alpha" />を大きくして、<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />から<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />から、強学習器<img src="https://latex.codecogs.com/gif.latex?f(x)&space;=&space;sign(\sum^{M}_{m=1}\alpha_t&space;f_m(x))" />を作る。
+  4. 誤分類の少ない学習器の重み<img src="https://latex.codecogs.com/gif.latex?\alpha" />を大きくして、<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />から<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />から、強学習器<img src="https://latex.codecogs.com/gif.latex?f(x)&space;=&space;sign(\sum^{M}_{m=1}\alpha_m&space;f_m(x))" />を作る。
 
   Reference: https://mathwords.net/adaboost　
 
