@@ -27,7 +27,7 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 ## Supervised Learning
   
 - Bagging (**B**ootstrap **Agg**regat**ing**)  
-　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめることでPredictionをする。Ensemble methodsの一つ。  
+　Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめる(単に平均を取るだけ)ことでPredictionをする。Ensemble methodsの一つ。  
 
 - Boosting  
 　弱学習器から強学習器を作る方法のこと。Ensemble methodsの一つ。
