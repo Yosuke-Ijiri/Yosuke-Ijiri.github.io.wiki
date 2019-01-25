@@ -82,3 +82,10 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 # Data Science in general  
 https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-c81826082ac3  
 > To avoid getting put out in the cold by an AI Winter, the best thing you can do is **be specific** about the problem you are trying to solve and understand its nature. After that, find approaches that provide an intuitive path to a solution for that particular problem.
+
+# Statistics
+
+- Standard Deviation (標準偏差):  
+  標本の標準偏差 = Square root of sample variance  
+  母集団の標準偏差 = Square root of variance  
+- Standard Error (標準誤差): (wiki)母集団からある数の標本を選ぶとき、選ぶ組み合わせに依って統計量がどの程度ばらつくかを、全ての組み合わせについての標準偏差で表したものをいう。
