@@ -81,7 +81,16 @@ Welcome to the Yosuke-Ijiri.github.io wiki!
 
 # Data Science in general  
 https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-c81826082ac3  
-> To avoid getting put out in the cold by an AI Winter, the best thing you can do is **be specific** about the problem you are trying to solve and understand its nature. After that, find approaches that provide an intuitive path to a solution for that particular problem.
+> To avoid getting put out in the cold by an AI Winter, the best thing you can do is **be specific** about the problem you are trying to solve and understand its nature. After that, find approaches that provide an intuitive path to a solution for that particular problem.  
+
+- Feature Selection  
+  - PCA (Principal Component Analysis) 分散が大きくなる軸を探す。何番目までの軸を使うかで次元削減  
+  - 各特徴を外した時にMSEがどのくらい増えるかによってVariable Importanceを計算  
+  - Gini Coefficient を使う方法もある  
+  - OOBを使う方法もある  
+  - LASSOを使うと、Featureの係数が0になることが多いので、結果的にFeature Selectionになっている  
+
+  
 
 # Statistics
 
