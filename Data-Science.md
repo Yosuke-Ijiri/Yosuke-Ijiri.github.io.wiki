@@ -1,1 +1,89 @@
-a
+# Data Science  
+https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-c81826082ac3  
+> To avoid getting put out in the cold by an AI Winter, the best thing you can do is **be specific** about the problem you are trying to solve and understand its nature. After that, find approaches that provide an intuitive path to a solution for that particular problem.  
+
+- Feature Selection  
+  - PCA (Principal Component Analysis) 分散が大きくなる軸を探す。何番目までの軸を使うかで次元削減  
+  - 各特徴を外した時にMSEがどのくらい増えるかによってVariable Importanceを計算  
+  - Gini Coefficient を使う方法もある  
+  - OOBを使う方法もある  
+  - LASSOを使うと、Featureの係数が0になることが多いので、結果的にFeature Selectionになっている  
+
+# Data
+
+- Curse of dimensionality (次元の呪い)  
+  [一言説明]  
+  [発展]
+  http://www.visiondummy.com/2014/04/curse-dimensionality-affect-classification/
+
+- No Free Lunch Theorem
+
+- Cross Validation
+
+- SMOTE (Synthetic Minority Over-sampling Technique)
+
+- Multicollinearity (多重共線性)  
+  e.g. dummy variables not doing 'pd.get_dummies(df,drop_first=True)': Dummy Variable Trap  
+  In this case, X becomes singular matrix (正則行列でない/逆行列が存在しない).
+  https://www.algosome.com/articles/dummy-variable-trap-regression.html
+
+- Boostrap Sampling  
+  重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。
+
+
+# Models
+
+## Supervised Learning
+  
+- Bagging (**B**ootstrap **Agg**regat**ing**)  
+  Boostrap Samplingにより得た各標本を使って学習をし、その各結果をまとめる(単に平均を取るだけ)ことでPredictionをする。Ensemble methodsの一つ。  
+
+- Boosting  
+  弱学習器から強学習器を作る方法のこと。Ensemble methodsの一つ。    
+  理論的にはERMで、loss functionをexponential lossとし、ensemble de classifiersをH_lambda (= lambda-enveloppe convexe de G)としたもの。  
+  ただし、これはprobleme d'optimisation convexeであるにも関わらず、H_lambdaが無限次元である可能性があり、解くのが難しい。そこで、これをアルゴリズムとして近似解を計算可能なものにしたのが、次のAdaBoostである。M→+∞とすれば、きちんとBoostingの理論解に収束する。
+
+- AdaBoost (**Ada**ptive **Boost**ing)    
+  AdaBoostは前の分類機の間違いに応じて調整された次の分類機を作るという意味で適応的(Adaptive)である。　
+　
+  1. まず通常通りERM <img src="https://latex.codecogs.com/gif.latex?f_1(x)" /> を作る。  
+  2. 各データのloss functionに重み<img src="https://latex.codecogs.com/gif.latex?w" />をつけて、<img src="https://latex.codecogs.com/gif.latex?f_2(x)" />を作る。<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />で正しく分類できなかったデータに大きな重みをつける。  
+  3. 同様に<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />まで作る。  
+  4. 誤分類の少ない学習器の重み<img src="https://latex.codecogs.com/gif.latex?\alpha" />を大きくして、<img src="https://latex.codecogs.com/gif.latex?f_1(x)" />から<img src="https://latex.codecogs.com/gif.latex?f_M(x)" />から、強学習器<img src="https://latex.codecogs.com/gif.latex?f(x)&space;=&space;sign(\sum^{M}_{m=1}\alpha_m&space;f_m(x))" />を作る。
+
+  Reference: https://mathwords.net/adaboost　
+
+- XG Boost  
+  XGBoost stands for “Extreme Gradient Boosting”  
+  XGBoostとは，Gradient BoostingとRandom Forestsを組み合わせたアンサンブル学習である。
+  Ref: https://xgboost.readthedocs.io/en/latest/tutorials/model.html
+- Linear Regression  
+  Different from Econometrics?
+
+- Logistic Regression  
+  ベルヌーイ分布に基づく最尤推定?  
+  Different from Econometrics?
+
+- Lasso
+
+- Ridge
+
+- Decision Tree
+
+- Random Forest
+  各識別器で使用する特徴量を指定回数だけランダムに選択し、平均を取る。Baggingは標本自体を変えるという点で異なる。
+
+- k-NN
+
+- Support Vector Machine (SVM, or Support Vector machine Classification, SVC)
+  超平面を使って線形分離する  
+ - RKHS (Reproducing Kernel Hilbert Space)  
+  再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる
+
+- Neural Network
+
+## Unsupervised Learning
+
+- K-means
+
+- Community Detection
