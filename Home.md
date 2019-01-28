@@ -90,7 +90,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - OOBを使う方法もある  
   - LASSOを使うと、Featureの係数が0になることが多いので、結果的にFeature Selectionになっている  
 
-  
+# Programming  
+  - オブジェクト指向についての興味深いブログ: https://satoshi.blogs.com/life/2004/09/post.html
 
 # Statistics
 
