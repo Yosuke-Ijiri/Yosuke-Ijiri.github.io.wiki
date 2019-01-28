@@ -1,3 +1,6 @@
-*[[Model]]  
+[[Home]]   
 [[Data Science]]  
-  *[[Data Science#Data]]
+  *[[Data Science#Data]]  
+  *[[Data Science#Models]]  
+    **[[Data Science#Models#Supervised Learning]]  
+    **[[Data Science#Models#Supervised Learning]]  
