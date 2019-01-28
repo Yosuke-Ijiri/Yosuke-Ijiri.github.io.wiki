@@ -1,3 +1,3 @@
 *[[Model]]  
 [[Data Science]]  
-  [[Data Science#Data]]
+  *[[Data Science#Data]]
