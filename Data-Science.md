@@ -84,6 +84,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 
 - Quantile Regression  
   - https://devblog.thebase.in/entry/2018/12/06/110655
+  - "年収など偏りがある分布を平均値ではなく、中央値で確認したい場合に利用されます。"
+  - "各分位点での予測値の開きをみる"ことも。
 
 ## Unsupervised Learning
 
