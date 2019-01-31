@@ -80,7 +80,10 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
  - RKHS (Reproducing Kernel Hilbert Space)  
   再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる
 
-- Neural Network
+- Neural Network  
+
+- Quantile Regression  
+  - https://devblog.thebase.in/entry/2018/12/06/110655
 
 ## Unsupervised Learning
 
