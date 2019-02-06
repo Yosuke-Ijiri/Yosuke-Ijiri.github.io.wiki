@@ -87,6 +87,10 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - "年収など偏りがある分布を平均値ではなく、中央値で確認したい場合に利用されます。"
   - "各分位点での予測値の開きをみる"ことも。
 
+- Nadaraya-Watson estimator of the posterior probability  
+  - The limit of k-Nearest Neighbours is that the nearest neighbour may be very far from X  
+  - Nadaraya-Watson estimator attempts to overcome this limitation by putting a weight 1 to Y if the input X is within a space and weight 0 if it is not. That way put a bigger weight to observations close to X and a smaller one to observations far from X.
+
 ## Unsupervised Learning
 
 - K-means
