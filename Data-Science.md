@@ -71,7 +71,9 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - Decision Tree
 
 - Random Forest
-  各識別器で使用する特徴量を指定回数だけランダムに選択し、平均を取る。Baggingは標本自体を変えるという点で異なる。
+  - 各識別器で使用する特徴量を指定回数だけランダムに選択し、平均を取る。Baggingは標本自体を変えるという点で異なる。  
+  - RF uses bagging & randomisation.  
+  - Before splitting the data into each node of a decision tree bootstrap, randomise the collection of predictive variables (data X). This randomisation enriches the rule.  
 
 - k-NN
 
