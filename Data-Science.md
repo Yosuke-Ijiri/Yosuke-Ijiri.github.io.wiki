@@ -82,9 +82,11 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - Nadaraya-Watson estimator attempts to overcome this limitation by putting a weight 1 to Y if the input X is within a space and weight 0 if it is not. That way put a bigger weight to observations close to X and a smaller one to observations far from X.
 
 - Support Vector Machine (SVM, or Support Vector machine Classification, SVC)
-  超平面を使って線形分離する  
- - RKHS (Reproducing Kernel Hilbert Space)  
-  再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる
+  - 超平面を使って線形分離する  
+  - RKHS (Reproducing Kernel Hilbert Space)  
+  再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる  
+  - Data split based on $<x_i, x_j>$.  
+  - In case of non-linear separator, think about only features of the data, $(\phi(X), Y)$, instead of $(X, Y)$.
 
 - Neural Network  
 
