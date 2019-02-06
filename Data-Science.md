@@ -85,8 +85,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - 超平面を使って線形分離する  
   - RKHS (Reproducing Kernel Hilbert Space)  
   再生核ヒルベルト空間へ写像し、その特徴空間上でSVMで線形分離を行うことで、非線形分類問題にも対応できる  
-  - Data split based on $<x_i, x_j>$.  
-  - In case of non-linear separator, think about only features of the data, $(\phi(X), Y)$, instead of $(X, Y)$.
+  - Data split based on <img src="https://latex.codecogs.com/gif.latex?<x_i, x_j>" />.  
+  - In case of non-linear separator, think about only features of the data, <img src="https://latex.codecogs.com/gif.latex?(\phi(X), Y)" />, instead of (X, Y).
 
 - Neural Network  
 
