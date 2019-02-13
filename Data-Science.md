@@ -92,6 +92,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - In case of non-linear separator, think about only features of the data, <img src="https://latex.codecogs.com/gif.latex?(\phi(X), Y)" />, instead of (X, Y).
 
 - Neural Network  
+  - http://nnadl-ja.github.io/nnadl_site_ja/chap3.html
 
 - Quantile Regression  
   - https://devblog.thebase.in/entry/2018/12/06/110655
