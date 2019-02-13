@@ -5,3 +5,4 @@
   - vi ~/.bash_profile
   - export PATH=$PATH:<path> で設定
   - echo $PATH で確認
+  - source ~/.bash_profile で反映
