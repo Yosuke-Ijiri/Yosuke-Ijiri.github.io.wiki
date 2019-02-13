@@ -30,6 +30,9 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - Boostrap Sampling  
   重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。
 
+- Stochastic Gradient Descent
+
+- Gradient Descent
 
 # Models
 
