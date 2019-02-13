@@ -3,3 +3,5 @@
 
 - Environment variables (PATH) in Mac
   - vi ~/.bash_profile
+  - export PATH=$PATH:<path> で設定
+  - echo $PATH で確認
