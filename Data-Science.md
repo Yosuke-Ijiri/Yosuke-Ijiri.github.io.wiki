@@ -99,6 +99,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - "年収など偏りがある分布を平均値ではなく、中央値で確認したい場合に利用されます。"
   - "各分位点での予測値の開きをみる"ことも。
 
+- Pagerank  
+  - https://math-fun.net/20180809/1195/
 
 ## Unsupervised Learning
 
