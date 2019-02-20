@@ -13,4 +13,6 @@
 
 - Mahalanobis Distance
   - https://mathwords.net/mahalanobis  
+  - https://toxweblog.toxbe.com/2018/04/24/mahalanobis-machine-learning-python/  
+  - https://qiita.com/shopetan/items/30f6e0932485c976a946  
   - データ群の平均からの距離ではなく、データの各方向への散らばり具合まで考慮した「データ群からの距離」を測る
