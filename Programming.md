@@ -6,3 +6,6 @@
   - export PATH=$PATH:<path> で設定
   - echo $PATH で確認
   - source ~/.bash_profile で反映
+
+- 計算オーダーについて
+  - O(n), O(n^2)などについてのより詳細を。
