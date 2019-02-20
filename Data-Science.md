@@ -31,10 +31,11 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   重複ありでランダムに標本を取り出すこと。極限的に、全標本の36%は選ばれないことになる(Out-of-Bag, OOB)。
 
 - Gradient Descent (最急降下法)
+  - https://mathwords.net/sgd
 
 - Stochastic Gradient Descent (確率的勾配降下法)
   - 訓練データがランダムにシャッフルされる事により、確率的に局所解にはまりにくくなる効果がある。
-
+  - https://shironeko.hateblo.jp/entry/2016/10/29/173634
 
 # Models
 
