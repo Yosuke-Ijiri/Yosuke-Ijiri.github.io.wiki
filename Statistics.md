@@ -8,6 +8,8 @@
   - 現在の状態のみが未来の状態に影響をあたえる(過去の状態は無関係)確率過程のこと
 - マルコフ連鎖
   - 確率変数がとりうる状態の空間が離散的なマルコフ過程のこと
+- U Statistics
+  - https://en.wikipedia.org/wiki/U-statistic
 
 - Mahalanobis Distance
   - https://mathwords.net/mahalanobis  
