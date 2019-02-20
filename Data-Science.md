@@ -36,6 +36,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - Stochastic Gradient Descent (確率的勾配降下法)
   - 訓練データがランダムにシャッフルされる事により、確率的に局所解にはまりにくくなる効果がある。
   - https://shironeko.hateblo.jp/entry/2016/10/29/173634
+  - This can be regarded as an online learning
 
 # Models
 
