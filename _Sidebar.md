@@ -3,4 +3,4 @@
 [[Data Science]]  
   *[[Data Science#Data]]  
   *[[Data Science#Models]]  
-[[Programming]]  
+[[Computer Science]]  
