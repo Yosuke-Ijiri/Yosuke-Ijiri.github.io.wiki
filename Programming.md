@@ -1,4 +1,4 @@
-# Programming  
+# Computer Science  
   - オブジェクト指向についての興味深いブログ: https://satoshi.blogs.com/life/2004/09/post.html
 
 - Environment variables (PATH) in Mac
@@ -9,3 +9,4 @@
 
 - 計算オーダーについて
   - O(n), O(n^2)などについてのより詳細を。
+  - http://web.mit.edu/16.070/www/lecture/big_o.pdf  
