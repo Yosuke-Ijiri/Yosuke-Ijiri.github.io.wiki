@@ -4,6 +4,11 @@
   標本の標準偏差 = Square root of sample variance  
   母集団の標準偏差 = Square root of variance  
 - Standard Error (標準誤差): (wiki)母集団からある数の標本を選ぶとき、選ぶ組み合わせに依って統計量がどの程度ばらつくかを、全ての組み合わせについての標準偏差で表したものをいう。
+
+- t-value  
+  - is the value of the t-test where it is tested whether the estimated coefficient is significantly different from zero.  
+- p-value  
+  - is the probability for a statistical model given under the null hypothesis of obtaining the same or more extreme value than that observed.  
 - マルコフ過程
   - 現在の状態のみが未来の状態に影響をあたえる(過去の状態は無関係)確率過程のこと
 - マルコフ連鎖
