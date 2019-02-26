@@ -1,5 +1,11 @@
 # Statistics
 
+- 指数分布  
+  - 次に起こるまでの「期間」に関する分布
+  - https://bellcurve.jp/statistics/course/8009.html  
+- ポワソン分布  
+  - ある期間に起こる「回数」に関する分布 (ある期間に平均してλ回起こる現象が、ある期間にちょうどX回起きる確率の分布)
+
 - Standard Deviation (標準偏差):  
   標本の標準偏差 = Square root of sample variance  
   母集団の標準偏差 = Square root of variance  
