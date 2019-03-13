@@ -39,6 +39,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - This can be regarded as an online learning
 
 # Models
+- Microsoft Azure Machine Learning Studio アルゴリズムの選択方法
+  https://docs.microsoft.com/ja-jp/azure/machine-learning/studio/algorithm-choice
 
 ## Supervised Learning
   
