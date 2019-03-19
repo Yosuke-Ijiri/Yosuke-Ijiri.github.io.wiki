@@ -78,6 +78,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - Ridge
 
 - Decision Tree
+  - https://dev.classmethod.jp/machine-learning/2017ad_20171211_dt-2/
 
 - Random Forest
   - 各識別器で使用する特徴量を指定回数だけランダムに選択し、平均を取る。Baggingは標本自体を変えるという点で異なる。  
