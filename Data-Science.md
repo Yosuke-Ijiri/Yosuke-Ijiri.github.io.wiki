@@ -21,6 +21,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - Cross Validation
 
 - SMOTE (Synthetic Minority Over-sampling Technique)
+  - https://www.slideshare.net/ShumaIshigami/smote-resampling-method-slides-02192018
+  - 1. ある少数派サンプルAについて、少数派サンプルの中からk 近傍を探す 2. サンプルAとその少数派近傍サンプルの特徴量の差をとる 3. とった差に0~1までの乱数をかけ、サンプルAに加える 4. 元のサンプルAとAの近傍の間に位置する新しいサンプルが SMOTEサンプルとなる
 
 - Multicollinearity (多重共線性)  
   e.g. dummy variables not doing 'pd.get_dummies(df,drop_first=True)': Dummy Variable Trap  
