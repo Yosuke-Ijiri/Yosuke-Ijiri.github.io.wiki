@@ -114,3 +114,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - K-means
 
 - Community Detection
+
+# Evaluation Method
+ - https://medium.com/thalus-ai/performance-metrics-for-classification-problems-in-machine-learning-part-i-b085d432082b
+ - Confusion Matrix, Accuracy, Precision, Sensitivity, Specificity
