@@ -33,3 +33,6 @@
 
 - 分散共分散行列
   - マハラノビス距離にも登場
+
+- 固有値、固有ベクトル
+  - https://qiita.com/kenmatsu4/items/2a8573e3c878fc2da306
