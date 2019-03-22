@@ -114,6 +114,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - kernel PCA
   - https://qiita.com/kenmatsu4/items/2a8573e3c878fc2da306
   - Keywords: eigenvector, eigenvalue
+　- http://rtokei.tech/machine-learning/機械学習アルゴリズムカーネル主成分分析/
 
 ## Unsupervised Learning
 
