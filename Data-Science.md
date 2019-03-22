@@ -111,6 +111,10 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - Pagerank  
   - https://math-fun.net/20180809/1195/
 
+- kernel PCA
+  - https://qiita.com/kenmatsu4/items/2a8573e3c878fc2da306
+  - Keywords: eigenvector, eigenvalue
+
 ## Unsupervised Learning
 
 - K-means
