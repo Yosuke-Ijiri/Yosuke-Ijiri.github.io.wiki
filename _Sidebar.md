@@ -1,5 +1,5 @@
 [[Home]]   
-[[Statistics & Mathematics]]  
+[[Statistics Mathematics]]  
 [[Data Science]]  
   *[[Data Science#Data]]  
   *[[Data Science#Models]]  
