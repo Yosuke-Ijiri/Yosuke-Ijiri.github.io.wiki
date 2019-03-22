@@ -1,4 +1,4 @@
-# Statistics
+# Statistics & Mathematics
 
 - 指数分布  
   - (ある期間に平均してλ回起こる現象が) 次に起こるまでの「期間」に関する分布
