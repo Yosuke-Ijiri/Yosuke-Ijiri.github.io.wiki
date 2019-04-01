@@ -123,6 +123,9 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 
 - Community Detection
 
+- One-Class Support Vector Machine
+  - クラス1とクラス2を分けるのではなく、写像先で原点に近いか否かでわける
+
 # Evaluation Method
  - https://medium.com/thalus-ai/performance-metrics-for-classification-problems-in-machine-learning-part-i-b085d432082b
  - Confusion Matrix, Accuracy, Precision, Sensitivity, Specificity
