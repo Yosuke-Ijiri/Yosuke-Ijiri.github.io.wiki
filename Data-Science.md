@@ -101,6 +101,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - In case of non-linear separator, think about only features of the data, <img src="https://latex.codecogs.com/gif.latex?(\phi(X), Y)" />, instead of (X, Y).
   - http://rtokei.tech/machine-learning/機会学習アルゴリズム〜サポートベクトルマシン/
 
+  - Vapnik's principle. ある問題を解く際 に，途中でそれよりも難しい問題を解いてはならない. SVMはkernelでdensityの計算を避けている。
+
 - Neural Network  
   - http://nnadl-ja.github.io/nnadl_site_ja/chap3.html
 
