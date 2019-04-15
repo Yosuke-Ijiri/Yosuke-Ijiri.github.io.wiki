@@ -24,6 +24,7 @@
   - 確率変数がとりうる状態の空間が離散的なマルコフ過程のこと
 - U Statistics
   - https://en.wikipedia.org/wiki/U-statistic
+  - S2 Techniques avancées d'apprentissage 'Notes_Ranking.pdf' 参照 (ROCカーブなども)
 
 - Mahalanobis Distance
   - https://mathwords.net/mahalanobis  
