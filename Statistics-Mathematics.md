@@ -14,6 +14,9 @@
   - "標準誤差（SE：standard error）は推定量の標準偏差であり、標本から得られる推定量そのもののバラつき（＝精度）を表すものです。標準誤差は、一般的に「標本平均の標準誤差（SEM：standard error of mean）」を意味します。標準誤差の計算には17‐4章で学んだ中心極限定理を使います。"
   - "標準誤差は、母集団から抽出された標本から標本平均を求める場合、標本平均の値が母平均に対してどの程度ばらついているかを表すものです。"
 
+- t-distribution and standard normal distribution
+  - If t as degree of freedom increases, that reduces the tails and the distribution approaches to normal distribution N(0,1). Practically, if the degree of freedom goes beyond 30, we can say that it is already asymptotically a normal distribution.
+
 - t-value  
   - is the value of the t-test where it is tested whether the estimated coefficient is significantly different from zero.  
 - p-value  
