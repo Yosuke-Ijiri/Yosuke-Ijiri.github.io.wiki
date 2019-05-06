@@ -10,3 +10,7 @@
 - 計算オーダーについて
   - O(n), O(n^2)などについてのより詳細を。
   - http://web.mit.edu/16.070/www/lecture/big_o.pdf  
+
+- For creating applications
+  - R: Shinny
+  - Python: Flask
