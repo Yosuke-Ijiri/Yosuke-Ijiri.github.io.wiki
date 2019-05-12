@@ -41,3 +41,6 @@
 
 - 固有値、固有ベクトル
   - https://qiita.com/kenmatsu4/items/2a8573e3c878fc2da306
+
+- Kernel Trick
+  - Linear Regression Analysis studies the characteristics of linear data with linear equations, whereas Kernel Method allows us to analyse the characteristics of non-linear data with linear equations.
