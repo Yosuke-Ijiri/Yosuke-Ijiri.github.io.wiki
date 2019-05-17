@@ -45,3 +45,7 @@
 - Kernel Trick
   - Linear Regression Analysis studies the characteristics of linear data with linear equations, whereas Kernel Method allows us to analyse the characteristics of non-linear data with linear equations.
   - Kernel Method is capable of dealing with not only numerical values but also other types of data such as text, graph, image and audio.
+
+- NP-complete problem
+
+- NP-hard problem
