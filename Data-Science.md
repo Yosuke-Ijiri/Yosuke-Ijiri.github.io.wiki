@@ -132,6 +132,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
   - https://www.youtube.com/watch?v=-H28H1unn0M
 
 - Recurrent Neural Network (RNN)
+  - https://www.imagazine.co.jp/再帰型ニューラルネットワークの「基礎の基礎」/  
 
 - Dynamic Time Warping
   - http://sinhrks.hatenablog.com/entry/2014/11/14/232603
