@@ -131,6 +131,8 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 - MCMC
   - https://www.youtube.com/watch?v=-H28H1unn0M
 
+- Recurrent Neural Network (RNN)
+
 - Dynamic Time Warping
   - http://sinhrks.hatenablog.com/entry/2014/11/14/232603
 
