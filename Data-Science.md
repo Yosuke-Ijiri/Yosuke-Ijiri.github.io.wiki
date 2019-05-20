@@ -136,6 +136,7 @@ https://towardsdatascience.com/is-deep-learning-already-hitting-its-limitations-
 
 - Dynamic Time Warping
   - http://sinhrks.hatenablog.com/entry/2014/11/14/232603
+  - Good example with Typhoon tracks: https://y-uti.hatenablog.jp/entry/2016/01/10/200944
 
 # Evaluation Method
  - https://medium.com/thalus-ai/performance-metrics-for-classification-problems-in-machine-learning-part-i-b085d432082b
